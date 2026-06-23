@@ -1,0 +1,37 @@
+﻿posicion,equipo,siglas,partidos_jugados,ganados,empatados,perdidos,puntos,goles_favor,goles_contra,diferencia_goles,grupo
+1,Arsenal FC,ARS,8,8,0,0,24,23,4,19,League phase
+2,FC Bayern München,FCB,8,7,0,1,21,22,8,14,League phase
+3,Liverpool FC,LIV,8,6,0,2,18,20,8,12,League phase
+4,Tottenham Hotspur FC,TOT,8,5,2,1,17,17,7,10,League phase
+5,FC Barcelona,FCB,8,5,1,2,16,22,14,8,League phase
+6,Chelsea FC,CHE,8,5,1,2,16,17,10,7,League phase
+7,Sporting Clube de Portugal,SPO,8,5,1,2,16,17,11,6,League phase
+8,Manchester City FC,MCI,8,5,1,2,16,15,9,6,League phase
+9,Real Madrid CF,RMA,8,5,0,3,15,21,12,9,League phase
+10,FC Internazionale Milano,INT,8,5,0,3,15,15,7,8,League phase
+11,Paris Saint-Germain FC,PSG,8,4,2,2,14,21,11,10,League phase
+12,Newcastle United FC,NEW,8,4,2,2,14,17,7,10,League phase
+13,Juventus FC,JUV,8,3,4,1,13,14,10,4,League phase
+14,Club Atlético de Madrid,ATL,8,4,1,3,13,17,15,2,League phase
+15,Atalanta BC,ATA,8,4,1,3,13,10,10,0,League phase
+16,Bayer 04 Leverkusen,B04,8,3,3,2,12,13,14,-1,League phase
+17,Borussia Dortmund,BVB,8,3,2,3,11,19,17,2,League phase
+18,PAE Olympiakos SFP,OLY,8,3,2,3,11,10,14,-4,League phase
+19,Club Brugge KV,BRU,8,3,1,4,10,15,17,-2,League phase
+20,Galatasaray SK,GAL,8,3,1,4,10,9,11,-2,League phase
+21,AS Monaco FC,ASM,8,2,4,2,10,8,14,-6,League phase
+22,Qarabağ Ağdam FK,QAR,8,3,1,4,10,13,21,-8,League phase
+23,FK Bodø/Glimt,FK,8,2,3,3,9,14,15,-1,League phase
+24,Sport Lisboa e Benfica,BEN,8,3,0,5,9,10,12,-2,League phase
+25,Olympique de Marseille,MAR,8,3,0,5,9,11,14,-3,League phase
+26,Paphos FC,AEP,8,2,3,3,9,8,11,-3,League phase
+27,Royale Union Saint-Gilloise,USG,8,3,0,5,9,8,17,-9,League phase
+28,PSV,PSV,8,2,2,4,8,16,16,0,League phase
+29,Athletic Club,ATH,8,2,2,4,8,9,14,-5,League phase
+30,SSC Napoli,NAP,8,2,2,4,8,9,15,-6,League phase
+31,FC København,KOB,8,2,2,4,8,12,21,-9,League phase
+32,AFC Ajax,AJA,8,2,0,6,6,8,21,-13,League phase
+33,Eintracht Frankfurt,SGE,8,1,1,6,4,10,21,-11,League phase
+34,SK Slavia Praha,SLP,8,0,3,5,3,5,19,-14,League phase
+35,Villarreal CF,VIL,8,0,1,7,1,5,18,-13,League phase
+36,FK Kairat,KAI,8,0,1,7,1,7,22,-15,League phase
